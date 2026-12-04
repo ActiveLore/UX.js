@@ -15,10 +15,7 @@ With its focus on simplicity, flexibility, and performance, UX.js is an excellen
 
 # Installation
 
-Use jsdelivr for CDN hosting:
-https://cdn.jsdelivr.net/gh/activelore/UX.js@master/src/UX.js
-
-Or download and clone the full package.
+Download and clone the full package.
 
 # What is new
 ### UX.js Version 1.8: Exciting New Features & Enhancements
